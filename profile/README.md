@@ -13,7 +13,7 @@
 
 <br/>
 
-<a href="https://legalai.vercel.app/"><img src="https://img.shields.io/badge/🌐_Try_the_Platform-legalai.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live platform" /></a>
+<a href="https://legalaimain.vercel.app/"><img src="https://img.shields.io/badge/🌐_Try_the_Platform-legalai.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live platform" /></a>
 <img src="https://img.shields.io/badge/Status-Live-2ea44f?style=for-the-badge" alt="Status: Live" />
 <img src="https://img.shields.io/badge/Built_for-Indian_Law-FF9933?style=for-the-badge" alt="Built for Indian law" />
 
@@ -257,7 +257,7 @@ Trust is everything when the subject is legal. The platform is built with that i
 
 | Component | What it does | Repository |
 |---|---|---|
-| 🌐 **Web Application** | The user-facing experience for citizens and legal professionals | [**legalai.vercel.app**](https://legalai.vercel.app/) |
+| 🌐 **Web Application** | The user-facing experience for citizens and legal professionals | [**legalai.vercel.app**](https://legalaimain.vercel.app/) |
 | 🟢 **Application Backend** | Authentication, users and workspaces, matters, conversations, documents, and the secure gateway to the AI layer | [**LegalAI_Node_Backend**](https://github.com/LegalAI-tech/LegalAI_Node_Backend) |
 | 🐍 **AI Backend** | Agentic orchestration, retrieval-augmented generation, document analysis, translation and legal drafting | [**LegalAI-FastApi-Backend**](https://github.com/LegalAI-tech/LegalAI-FastApi-Backend) |
 | 🤗 **AI Backend Deployment** | Hosted AI service with document storage | [**Hugging Face Space**](https://huggingface.co/spaces/aryan195a/Legal-ai-backend-1) |
@@ -326,8 +326,8 @@ To build a **reliable, accessible and context-aware legal technology platform fo
 
 For questions, partnerships or feedback:
 
-- 🌐 **Platform:** [legalai.vercel.app](https://legalai.vercel.app/)
-- 📧 **Email:** `your-email@example.com` <!-- TODO: replace with the contact address -->
+- 🌐 **Platform:** [Website](https://legalaimain.vercel.app/)
+- 📧 **Email:** [tejasviaryan225@gmail.com](tejasviaryan225@gmail.com) 
 
 > Nyay Mitra is a production platform developed by its core team and is **not open to external contributions** at this time.
 
