@@ -13,7 +13,7 @@
 
 <br/>
 
-<a href="https://legalaimain.vercel.app/"><img src="https://img.shields.io/badge/🌐_Try_the_Platform-legalai.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live platform" /></a>
+<a href="https://legalaimain.vercel.app/"><img src="https://img.shields.io/badge/🌐_Try_the_Platform--0000?style=for-the-badge" alt="Live platform" /></a>
 <img src="https://img.shields.io/badge/Status-Live-2ea44f?style=for-the-badge" alt="Status: Live" />
 <img src="https://img.shields.io/badge/Built_for-Indian_Law-FF9933?style=for-the-badge" alt="Built for Indian law" />
 
