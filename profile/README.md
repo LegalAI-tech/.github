@@ -128,16 +128,16 @@ Nyay Mitra is built as three cooperating layers, so each does one job well.
 
 ```mermaid
 flowchart TB
-    U["👤 Citizens & Lawyers<br/><sub>Web application</sub>"]
-    N["🟢 Application Backend<br/><sub>Accounts · Security · Matters · Conversations</sub>"]
-    P["🐍 AI Backend<br/><sub>Agentic reasoning · Retrieval · Analysis · Translation · Drafting</sub>"]
-    D[("🗄️ Application Database<br/><sub>Users · Matters · Conversations</sub>")]
-    V[("🧬 Document Knowledge Index<br/><sub>Per-owner, semantic search</sub>")]
-    M["🧠 Large Language Models"]
+    U["👤 Citizens & Lawyers<br/>Web application"]
+    N["🟢 Application Backend<br/>Accounts and security<br/>Matters and conversations"]
+    P["🐍 AI Backend<br/>Agentic reasoning<br/>Retrieval and analysis<br/>Translation and drafting"]
+    D[("🗄️ Application Database<br/>Users, matters, chats")]
+    V[("🧬 Document Index<br/>Private, per owner")]
+    M["🧠 Language Models"]
 
     U -->|HTTPS| N
     N --> D
-    N -->|"Authenticated service calls"| P
+    N -->|"Authenticated calls"| P
     P --> V
     P --> M
 
