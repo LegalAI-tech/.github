@@ -2,8 +2,13 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=210&section=header&text=Nyay%20Mitra&fontSize=66&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI-Powered%20Legal%20Assistance%20for%20India&descSize=20&descAlignY=60" alt="Nyay Mitra banner" width="100%" />
 
-<!-- 🖼️ LOGO PLACEHOLDER: add your logo at assets/logo.png (or replace the URL below) and delete this comment -->
-<img src="./assets/logo.png" alt="Nyay Mitra logo" width="140" />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/logo-light.png">
+    <img src="./assets/logo-light.png" alt="Nyay Mitra Logo" width="140">
+  </picture>
+</p>
 
 # ⚖️ Nyay Mitra
 
@@ -257,7 +262,7 @@ Trust is everything when the subject is legal. The platform is built with that i
 
 | Component | What it does | Repository |
 |---|---|---|
-| 🌐 **Web Application** | The user-facing experience for citizens and legal professionals | [**legalai.vercel.app**](https://legalaimain.vercel.app/) |
+| 🌐 **Web Application** | The user-facing experience for citizens and legal professionals | [**légalai.software**](https://www.légalai.software/) |
 | 🟢 **Application Backend** | Authentication, users and workspaces, matters, conversations, documents, and the secure gateway to the AI layer | [**LegalAI_Node_Backend**](https://github.com/LegalAI-tech/LegalAI_Node_Backend) |
 | 🐍 **AI Backend** | Agentic orchestration, retrieval-augmented generation, document analysis, translation and legal drafting | [**LegalAI-FastApi-Backend**](https://github.com/LegalAI-tech/LegalAI-FastApi-Backend) |
 | 🤗 **AI Backend Deployment** | Hosted AI service with document storage | [**Hugging Face Space**](https://huggingface.co/spaces/aryan195a/Legal-ai-backend-1) |
@@ -326,7 +331,7 @@ To build a **reliable, accessible and context-aware legal technology platform fo
 
 For questions, partnerships or feedback:
 
-- 🌐 **Platform:** [Website]([https://légalai.software/](https://www.xn--lgalai-bva.software/))
+- 🌐 **Platform:** [légalai.software](https://www.xn--lgalai-bva.software/)
 - 📧 **Email:** [tejasviaryan225@gmail.com](tejasviaryan225@gmail.com) 
 
 > Nyay Mitra is a production platform developed by its core team and is **not open to external contributions** at this time.
