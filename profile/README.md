@@ -326,7 +326,7 @@ To build a **reliable, accessible and context-aware legal technology platform fo
 
 For questions, partnerships or feedback:
 
-- 🌐 **Platform:** [Website](https://legalaimain.vercel.app/)
+- 🌐 **Platform:** [Website]([https://légalai.software/](https://www.xn--lgalai-bva.software/))
 - 📧 **Email:** [tejasviaryan225@gmail.com](tejasviaryan225@gmail.com) 
 
 > Nyay Mitra is a production platform developed by its core team and is **not open to external contributions** at this time.
