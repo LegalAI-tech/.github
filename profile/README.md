@@ -4,7 +4,7 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/ldark.png">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark.png">
     <source media="(prefers-color-scheme: light)" srcset="./assets/light.png">
     <img src="./assets/logo-light.png" alt="Nyay Mitra Logo" width="140">
   </picture>
